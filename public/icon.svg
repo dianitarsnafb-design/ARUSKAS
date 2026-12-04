@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="akGrad" x1="48" y1="48" x2="464" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="akAccent" x1="150" y1="360" x2="380" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#akGrad)" />
+  <path d="M132 344C178 344 202 276 244 248C276 226 300 250 326 220C346 196 364 168 380 148" stroke="url(#akAccent)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M312 146H384V218" stroke="url(#akAccent)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="132" y="382" width="248" height="22" rx="11" fill="#CCFBF1" fill-opacity="0.7" />
+</svg>

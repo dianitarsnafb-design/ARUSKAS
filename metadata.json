@@ -1,0 +1,6 @@
+{
+  "name": "ArusKas — Keuangan & Investasi",
+  "description": "Aplikasi mobile-first (PWA) untuk mencatat pemasukan, pengeluaran, dan portofolio investasi yang terhubung langsung ke Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
